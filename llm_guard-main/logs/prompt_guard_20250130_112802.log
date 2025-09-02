@@ -1,0 +1,16 @@
+2025-01-30 11:28:02,840 - PromptGuard - INFO - Starting PromptGuard Server...
+2025-01-30 11:28:02,847 - PromptGuard - INFO - Initializing PromptGuard Service...
+2025-01-30 11:28:02,928 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-01-30 11:28:02,928 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-01-30 11:28:09,502 - PromptGuard - ERROR - Error initializing layers: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/protectai/deberta-v3-small-prompt-injection-v2.
+401 Client Error. (Request ID: Root=1-679b14f1-77903d9e559a999760b57dd2;93c526e5-43bf-4e66-9537-f282e6dc383c)
+
+Cannot access gated repo for url https://huggingface.co/protectai/deberta-v3-small-prompt-injection-v2/resolve/main/config.json.
+Access to model protectai/deberta-v3-small-prompt-injection-v2 is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-01-30 11:28:09,503 - PromptGuard - ERROR - Failed to start server: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/protectai/deberta-v3-small-prompt-injection-v2.
+401 Client Error. (Request ID: Root=1-679b14f1-77903d9e559a999760b57dd2;93c526e5-43bf-4e66-9537-f282e6dc383c)
+
+Cannot access gated repo for url https://huggingface.co/protectai/deberta-v3-small-prompt-injection-v2/resolve/main/config.json.
+Access to model protectai/deberta-v3-small-prompt-injection-v2 is restricted. You must have access to it and be authenticated to access it. Please log in.

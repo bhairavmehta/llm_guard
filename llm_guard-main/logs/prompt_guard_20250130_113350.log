@@ -1,0 +1,8 @@
+2025-01-30 11:33:50,069 - PromptGuard - INFO - Starting PromptGuard Server...
+2025-01-30 11:33:50,098 - PromptGuard - INFO - Initializing PromptGuard Service...
+2025-01-30 11:33:50,152 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-01-30 11:33:50,152 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-01-30 11:36:48,148 - PromptGuard - ERROR - Error initializing layers: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like protectai/deberta-v3-small-prompt-injection-v2 is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.
+2025-01-30 11:36:48,149 - PromptGuard - ERROR - Failed to start server: We couldn't connect to 'https://huggingface.co' to load this file, couldn't find it in the cached files and it looks like protectai/deberta-v3-small-prompt-injection-v2 is not the path to a directory containing a file named config.json.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.

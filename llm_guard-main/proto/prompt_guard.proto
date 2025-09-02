@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package prompt_guard;
+
+service PromptGuard {
+    rpc ProcessPrompt (PromptRequest) returns (PromptResponse) {}
+}
+
+message PromptRequest {
+    string user_input = 1;
+}
+
+message PromptResponse {
+    string result = 1;
+    bool is_malicious = 2;
+    repeated LayerResult layer_results = 3;
+}
+
+message LayerResult {
+    string layer_name = 1;
+    bool passed = 2;
+    string details = 3;
+}
